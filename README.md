@@ -12,7 +12,7 @@ FeiMa Driver의 로터리 노브 설정 파일을 고치는 Windows용 패치입
 ## 적용 방법
 
 1. 구매처에서 받은 **Windows용 FeiMa Driver**가 필요합니다. 실행 중이면 닫으세요.
-2. [최신 패치 ZIP](../../releases/latest)을 받아 압축을 풀고 `Start-Fix.cmd`를 실행하세요.
+2. [최신 패치 ZIP](https://github.com/good1662/FeiMa_Driver_Rotary_Fix/releases/latest)을 받아 압축을 풀고 `Start-Fix.cmd`를 실행하세요.
 3. 모델과 `device` 폴더가 들어 있는 FeiMa Driver 폴더를 선택하고 적용하세요. 설정 JSON 하나만 수정하고 같은 위치에 `.rotary-fix.bak` 백업을 남깁니다.
 
 다른 모델에는 적용하지 마세요. 외형이 같아도 Windows **장치 관리자 → 속성 → 자세히 → 하드웨어 ID**에서 USB ID를 확인하세요. [Temu](https://www.temu.com/macro-programmable-keyboard-one-handed-programmable-mechanical-keyboard-rgb-hot-swicking-6-key-1-knob-backlit-keyboard-suitable-for-work-and-gaming-g-601101893900305.html)와 [CSX Keys](https://csxkeys.com/products/hcy-k006-r6)는 유사한 6키 제품의 판매 예시이며, 호환이 확인된 구매처는 아닙니다.
@@ -22,3 +22,5 @@ FeiMa Driver의 로터리 노브 설정 파일을 고치는 Windows용 패치입
 ## 라이선스
 
 이 저장소의 독립 패치와 문서는 [MIT](LICENSE)입니다. 제조사 원본 드라이버와 펌웨어는 포함하지 않으며 MIT 적용 대상이 아닙니다. 원본은 구매처에서 받으세요. [SDCX WEB HUB](https://www.sdcx-tech.com/)는 별도의 웹 설정 도구이며 이 패치의 대상이 아닙니다.
+
+권리 관련 문제가 확인되면 해당 자료를 내립니다. [이슈](https://github.com/good1662/FeiMa_Driver_Rotary_Fix/issues)로 알려주세요.
