@@ -1,0 +1,17 @@
+# Do not commit vendor distributions or local keyboard data.
+*.exe
+*.dll
+*.sys
+*.bin
+*.zip
+*.rar
+*.7z
+*.bak
+*.doc
+*.docx
+FeiMa_Driver/
+device/
+profile/
+macro/
+settings.json
+.local/
